@@ -1,0 +1,24 @@
+# Local Markdown and illustrated research plan bundles
+*.[mM][dD]
+Waymo_World_Model_*_Week_Plan_with_Figures.zip
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local research data and model weights
+/Experiments/**/data/
+/Experiments/**/checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Local credentials
+.env
+.env.*
+!.env.example
