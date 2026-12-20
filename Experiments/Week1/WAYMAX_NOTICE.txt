@@ -1,0 +1,35 @@
+Waymax research materials
+
+This notice accompanies the following Week 1 files.
+
+    notebooks/data_demo.ipynb
+    notebooks/multi_actors_demo.ipynb
+    outputs/waymax_two_steps.csv
+
+The notebooks adapt the Waymax demos to use a local test record, inspect
+vehicle trajectories, and compare an ego command with log playback.
+The CSV contains the simulated transition from the second notebook.
+
+Upstream revision
+https://github.com/waymo-research/waymax/tree/a64dfec9be8576b60d9cecc94f406d9812d4a7d0
+
+This software and its accompanying simulation output was made using the
+Waymax Licensed Materials, provided by Waymo LLC under the Waymax License
+Agreement for Non-Commercial Use, available at
+https://github.com/waymo-research/waymax/blob/main/LICENSE,
+and your access and use of the Waymx Licensed Materials are governed by the
+terms and conditions contained therein.
+
+@inproceedings{waymax, title={Waymax: An Accelerated, Data-Driven Simulator for
+Large-Scale Autonomous Driving Research}, author={Cole Gulino and Justin Fu and
+Wenjie Luo and George Tucker and Eli Bronstein and Yiren Lu and Jean Harb and
+Xinlei Pan and Yan Wang and Xiangyu Chen and John D. Co-Reyes and Rishabh
+Agarwal and Rebecca Roelofs and Yao Lu and Nico Montali and Paul Mougin and
+Zoey Yang and Brandyn White and Aleksandra Faust, and Rowan McAllister and
+Dragomir Anguelov and Benjamin Sapp}, booktitle={Proceedings of the Neural
+Information Processing Systems Track on Datasets and Benchmarks},year={2023}}
+
+Use and redistribution of these files are subject to the Waymax License
+Agreement for Non-Commercial Use, including Section 2.c. Recipients must
+comply with all terms and conditions of that agreement and preserve this
+notice with any copies of these materials.
