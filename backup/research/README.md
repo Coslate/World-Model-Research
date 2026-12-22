@@ -7,10 +7,10 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 ## Research notes
 
 - [December 20, 2026 · Parking scenario design and residual updates in a looped Transformer](logs/2026-12-20.md)
-- [December 21, 2026 · Traffic replay as a control for measuring braking](logs/2026-12-21.md)
 
-## Literature review
+## Paper survey, December 21, 2026 – January 3, 2027
 
-- [S01 · CoPark parking criteria and Waymax collision rates](survey/S01.md)
+- [December 21, 2026 — Reading notes on CoPark and Waymax](logs/2026-12-21.md)
+- [S01 — Parking success criteria and collision rates across traffic models](survey/S01.md)
 
-The notes include AI-assisted summaries, published results, worked examples and proposed experiments. The paired parking trials have yet to be run.
+These AI-assisted notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
