@@ -14,5 +14,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S01 — Parking success criteria and collision rates across traffic models](survey/S01.md)
 - [December 22, 2026 — Reading notes on camera delivery and state agreement](logs/2026-12-22.md)
 - [S02 — Simulator timing and reproducibility in CARLA, BehaviorBench and stable-envs](survey/S02.md)
+- [December 23, 2026 — Reading notes on observation windows](logs/2026-12-23.md)
+- [S03 — Time windows and annotation limits in WOMD, nuPlan, DLP and nuScenes](survey/S03.md)
 
 These AI-assisted notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
