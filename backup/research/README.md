@@ -16,5 +16,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S02 — Simulator timing and reproducibility in CARLA, BehaviorBench and stable-envs](survey/S02.md)
 - [December 23, 2026 — Reading notes on observation windows](logs/2026-12-23.md)
 - [S03 — Time windows and annotation limits in WOMD, nuPlan, DLP and nuScenes](survey/S03.md)
+- [December 24, 2026 — What a higher driving score tells us](logs/2026-12-24.md)
+- [S04 — Forecasts, driving decisions and individual counterfactuals](survey/S04.md)
 
 These AI-assisted notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
