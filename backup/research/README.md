@@ -21,4 +21,4 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [December 25, 2026 — Can a model locate a car but miss its brake lights?](logs/2026-12-25.md)
 - [S05 — Local visual detail in DINOv2, SigLIP and InternVL](survey/S05.md)
 
-These AI-assisted notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
+These automatically compiled notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
