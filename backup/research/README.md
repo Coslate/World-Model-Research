@@ -20,5 +20,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S04 — Forecasts, driving decisions and individual counterfactuals](survey/S04.md)
 - [December 25, 2026 — Can a model locate a car but miss its brake lights?](logs/2026-12-25.md)
 - [S05 — Local visual detail in DINOv2, SigLIP and InternVL](survey/S05.md)
+- [December 26, 2026 — What query counts tell us](logs/2026-12-26.md)
+- [S06 — Visual compression and structured inputs](survey/S06.md)
 
 These notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
