@@ -22,5 +22,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S05 — Local visual detail in DINOv2, SigLIP and InternVL](survey/S05.md)
 - [December 26, 2026 — What query counts tell us](logs/2026-12-26.md)
 - [S06 — Visual compression and structured inputs](survey/S06.md)
+- [December 27, 2026 — What does the next step use?](logs/2026-12-27.md)
+- [S07 — Joint prediction and feedback](survey/S07.md)
 
 These notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
