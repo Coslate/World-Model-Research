@@ -24,5 +24,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S06 — Visual compression and structured inputs](survey/S06.md)
 - [December 27, 2026 — What does the next step use?](logs/2026-12-27.md)
 - [S07 — Joint prediction and feedback](survey/S07.md)
+- [December 28, 2026 — Can a model locate an object yet miss its speed?](logs/2026-12-28.md)
+- [S08 — Representation collapse and local cues](survey/S08.md)
 
 These notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
