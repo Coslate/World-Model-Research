@@ -26,5 +26,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S07 — Joint prediction and feedback](survey/S07.md)
 - [December 28, 2026 — Can a model locate an object yet miss its speed?](logs/2026-12-28.md)
 - [S08 — Representation collapse and local cues](survey/S08.md)
+- [December 29, 2026 — Why can a winning path look worse on a second look?](logs/2026-12-29.md)
+- [S09 — Candidate ranking and model bias](survey/S09.md)
 
 These notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
