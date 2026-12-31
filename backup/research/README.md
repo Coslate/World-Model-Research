@@ -28,5 +28,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S08 — Representation collapse and local cues](survey/S08.md)
 - [December 29, 2026 — Why can a winning path look worse on a second look?](logs/2026-12-29.md)
 - [S09 — Candidate ranking and model bias](survey/S09.md)
+- [December 30, 2026 — What can break a reward tie?](logs/2026-12-30.md)
+- [S10 — Online reinforcement learning and exploration](survey/S10.md)
 
 These notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
