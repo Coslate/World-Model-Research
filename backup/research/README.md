@@ -30,5 +30,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S09 — Candidate ranking and model bias](survey/S09.md)
 - [December 30, 2026 — What can break a reward tie?](logs/2026-12-30.md)
 - [S10 — Online reinforcement learning and exploration](survey/S10.md)
+- [December 31, 2026 — Does using fewer environment steps save training time?](logs/2026-12-31.md)
+- [S11 — Real interactions and imagined rollouts](survey/S11.md)
 
 These notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
