@@ -32,5 +32,7 @@ The research sequence tests visual bottlenecks, joint dynamics, then planner rob
 - [S10 — Online reinforcement learning and exploration](survey/S10.md)
 - [December 31, 2026 — Does using fewer environment steps save training time?](logs/2026-12-31.md)
 - [S11 — Real interactions and imagined rollouts](survey/S11.md)
+- [January 1, 2027 — Was the goal wrong, or did the controller miss it?](logs/2027-01-01.md)
+- [S12 — Long horizons and hierarchical planning](survey/S12.md)
 
 These notes summarize the papers’ methods and findings. The numerical comparisons use the authors’ published results.
